@@ -1,0 +1,605 @@
+{
+  "id": 1,
+  "locales": {
+    "ko": {
+      "label": "공지사항",
+      "title": "마을별 업그레이드 계획을 한눈에",
+      "items": [
+        [
+          "내 마을은 얼마나 성장했을까?",
+          "새 ‘마을’ 탭에서 건물·영웅·펫의 레벨과 목표까지 남은 시간, 필요한 자원을 확인하세요."
+        ],
+        [
+          "장인·연구·펫별로 다음 작업 정하기",
+          "계정 옆 ‘+ 계획 추가’로 작업을 고르세요. 타임라인에서 여러 계정의 작업을 시작 가능한 순서로 볼 수 있어요."
+        ],
+        [
+          "완료 알람에서 다음 작업과 비용 확인",
+          "다음 작업으로 대공포를 정하면 타이머와 완료 알람에 대공포와 필요한 골드가 함께 표시돼요."
+        ],
+        [
+          "물약으로 얼마나 단축될지 미리 보기",
+          "‘물약 모의 사용’으로 장인·연구 물약의 효과를 확인하세요. 게임에서 물약을 쓴 뒤 마을을 갱신하면 타이머에 반영돼요."
+        ],
+        [
+          "여러 계정도 빠르게 갱신하기",
+          "‘계정 → 게임 추가 설정’에서 데이터를 복사하세요. 돌아와 ‘빠른 갱신’을 누르면 해당 마을을 찾아요."
+        ]
+      ],
+      "android": [
+        "홈 화면 위젯도 더 편리하게",
+        "타이머의 계정·분류 필터가 위젯에도 적용돼요. 공간이 있으면 다음 작업과 비용도 보여요."
+      ]
+    },
+    "en": {
+      "label": "Announcements",
+      "title": "Plan upgrades for all your villages",
+      "items": [
+        [
+          "See how far your village has come",
+          "Open the new Village tab to check building, hero and pet levels and see how much time and what resources you still need to reach your goal."
+        ],
+        [
+          "Plan builders, research and pets separately",
+          "Tap “+ Add to plan” beside an account. The timeline shows tasks across your accounts in the order you can start them."
+        ],
+        [
+          "See the next task and cost in alerts",
+          "Planning an Air Defense after a Cannon? The Cannon timer and its completion alert show the Air Defense and how much gold you’ll need."
+        ],
+        [
+          "Preview time saved with potions",
+          "Simulate Builder and Research Potions in your plan. After using one in the game, update your village to adjust the remaining time."
+        ],
+        [
+          "Update multiple villages faster",
+          "In Accounts, tap “More Settings in CoC”. Copy the data, return and tap “Quick update”. CCTimer finds the matching village."
+        ]
+      ],
+      "android": [
+        "A more useful home screen widget",
+        "The widget follows your timer filters for accounts and categories. It also shows the next task and cost when there’s room."
+      ]
+    },
+    "ja": {
+      "label": "お知らせ",
+      "title": "村ごとのアップグレード計画をひと目で",
+      "items": [
+        [
+          "村の進み具合を確認",
+          "「村」タブで施設・ヒーロー・ペットの現在のレベルと、目標までにかかる時間や必要な資源を確認できます。"
+        ],
+        [
+          "次の作業を決めておく",
+          "大工・研究・ペットごとに計画を立てられます。タイムラインには、各アカウントの次の作業が開始できる順に並びます。"
+        ],
+        [
+          "完了通知に次の作業とコストを表示",
+          "計画を立てると、対応するタイマーと完了通知に次の作業と必要な資源が表示されます。"
+        ],
+        [
+          "ポーションの効果を反映",
+          "大工や研究のポーションを使った後に村を再度取り込むと、残り時間が調整されます。使う前に計画画面で効果を試算できます。"
+        ],
+        [
+          "複数の村をすばやく更新",
+          "「アカウント」タブから「ゲームの詳細設定」を開き、データをコピーします。アプリに戻って「クイック更新」をタップすると、該当する村が見つかります。"
+        ]
+      ],
+      "android": [
+        "ホーム画面のウィジェット",
+        "タイマーのアカウントとカテゴリの絞り込みがウィジェットにも反映されます。スペースがあれば次の作業とコストも表示されます。"
+      ]
+    },
+    "zh": {
+      "label": "公告",
+      "title": "各村庄的升级计划一目了然",
+      "items": [
+        [
+          "查看村庄升级进度",
+          "在“村庄”页查看建筑、英雄和战宠的当前等级，以及达到目标还需要的时间和资源。"
+        ],
+        [
+          "提前安排下一项任务",
+          "分别为建筑工人、研究和战宠制定计划。时间线会按最早可开始的时间，列出各账号的下一项任务。"
+        ],
+        [
+          "完成提醒显示下一项任务和花费",
+          "制定计划后，对应的计时器和完成提醒会显示下一项任务及所需资源。"
+        ],
+        [
+          "计入药水效果",
+          "使用建筑工人药水或研究药水后，重新导入村庄即可调整剩余时间。使用前还可以在任务计划中模拟药水效果。"
+        ],
+        [
+          "更快更新多个村庄",
+          "在“账号”页直接打开“游戏更多设置”。复制数据后，回到应用点按“快速更新”，即可自动找到对应的村庄。"
+        ]
+      ],
+      "android": [
+        "主屏幕小组件",
+        "计时器的账号和类别筛选也会应用到小组件。空间充足时，还会显示下一项任务和花费。"
+      ]
+    },
+    "ar": {
+      "label": "إعلانات",
+      "title": "خطط الترقية لكل قرية في لمحة",
+      "items": [
+        [
+          "تابع تقدّم قريتك",
+          "في تبويب «القرية»، اطّلع على المستويات الحالية للمباني والأبطال والحيوانات الأليفة، والوقت والموارد اللازمة لبلوغ هدفك."
+        ],
+        [
+          "خطّط للمهمة التالية",
+          "ضع خططًا منفصلة للبنّائين والبحث والحيوانات الأليفة. يرتّب الجدول الزمني المهام التالية لكل حساب حسب أقرب وقت لبدئها."
+        ],
+        [
+          "المهمة التالية وتكلفتها في تنبيه الإنجاز",
+          "عند وضع خطة، يعرض المؤقت المرتبط بها وتنبيه الإنجاز المهمة التالية والموارد المطلوبة."
+        ],
+        [
+          "احتساب تأثير الجرعات",
+          "أعد استيراد القرية بعد استخدام جرعة البنّاء أو البحث لتعديل الوقت المتبقي. يمكنك محاكاة تأثير الجرعات في الخطة قبل استخدامها."
+        ],
+        [
+          "حدّث عدة قرى بسرعة",
+          "افتح «إعدادات اللعبة الإضافية» من تبويب «الحسابات». انسخ البيانات ثم ارجع إلى التطبيق واضغط على «تحديث سريع» للعثور على القرية المطابقة."
+        ]
+      ],
+      "android": [
+        "أداة الشاشة الرئيسية",
+        "تسري فلاتر الحساب والفئة في المؤقتات على الأداة أيضًا. وإذا توفرت مساحة، تظهر المهمة التالية وتكلفتها."
+      ]
+    },
+    "zh-TW": {
+      "label": "公告",
+      "title": "各村莊的升級計畫一目了然",
+      "items": [
+        [
+          "查看村莊升級進度",
+          "在「村莊」分頁查看建築、英雄和戰寵的目前等級，以及達成目標還需要的時間和資源。"
+        ],
+        [
+          "事先安排下一項工作",
+          "分別為建築工人、研究和戰寵擬定計畫。時間軸會依最早可開始的時間，列出各帳號的下一項工作。"
+        ],
+        [
+          "完成通知顯示下一項工作和花費",
+          "排好計畫後，對應的計時器和完成通知會顯示下一項工作及所需資源。"
+        ],
+        [
+          "計入藥水效果",
+          "使用建築工人藥水或研究藥水後，重新匯入村莊即可調整剩餘時間。使用前也能在工作計畫中模擬藥水效果。"
+        ],
+        [
+          "更快更新多個村莊",
+          "從「帳號」分頁直接開啟「遊戲更多設定」。複製資料後，回到應用程式點選「快速更新」，即可自動找到對應的村莊。"
+        ]
+      ],
+      "android": [
+        "主畫面小工具",
+        "計時器的帳號和類別篩選也會套用至小工具。空間足夠時，還會顯示下一項工作和花費。"
+      ]
+    },
+    "fr": {
+      "label": "Annonces",
+      "title": "Les améliorations de chaque village en un coup d’œil",
+      "items": [
+        [
+          "Suivez les progrès de votre village",
+          "Dans l’onglet Village, consultez le niveau de vos bâtiments, héros et familiers, ainsi que le temps et les ressources nécessaires pour atteindre votre objectif."
+        ],
+        [
+          "Préparez la suite",
+          "Prévoyez séparément le travail des ouvriers, les recherches et les améliorations des familiers. La chronologie classe les prochaines tâches de vos comptes par date de début possible."
+        ],
+        [
+          "La prochaine tâche et son coût dans l’alerte de fin",
+          "Une fois la tâche planifiée, le minuteur associé et l’alerte de fin indiquent la prochaine tâche et les ressources à prévoir."
+        ],
+        [
+          "Tenez compte des potions",
+          "Après avoir utilisé une potion de l’ouvrier ou de recherche, réimportez le village pour ajuster le temps restant. Le planning permet de simuler l’effet d’une potion avant de l’utiliser."
+        ],
+        [
+          "Actualisez plusieurs villages plus vite",
+          "Depuis l’onglet Comptes, ouvrez « Plus de réglages du jeu ». Copiez les données, revenez dans l’appli et touchez « Mise à jour rapide » pour retrouver le village correspondant."
+        ]
+      ],
+      "android": [
+        "Widget de l’écran d’accueil",
+        "Le widget reprend les filtres de compte et de catégorie des minuteurs. Si la place le permet, il affiche aussi la prochaine tâche et son coût."
+      ]
+    },
+    "de": {
+      "label": "Mitteilungen",
+      "title": "Die Verbesserungen für jedes Dorf im Überblick",
+      "items": [
+        [
+          "Fortschritt im Dorf",
+          "Im Tab „Dorf“ siehst du die aktuellen Stufen deiner Gebäude, Helden und Begleiter sowie die Zeit und die Ressourcen, die du noch für dein Ziel brauchst."
+        ],
+        [
+          "Nächste Aufgaben planen",
+          "Plane Bauarbeiter, Forschung und Begleiter getrennt. Der Zeitplan zeigt die nächsten Aufgaben aller Konten in der Reihenfolge, in der du sie starten kannst."
+        ],
+        [
+          "Nächste Aufgabe und Kosten in der Abschlussmeldung",
+          "Wenn du eine Aufgabe einplanst, zeigen der zugehörige Timer und die Abschlussmeldung die nächste Aufgabe und die benötigten Ressourcen an."
+        ],
+        [
+          "Tränke berücksichtigen",
+          "Importiere dein Dorf nach einem Bauarbeiter- oder Forschungstrank erneut, um die Restzeit anzupassen. Im Plan kannst du die Wirkung vorab simulieren."
+        ],
+        [
+          "Mehrere Dörfer schneller aktualisieren",
+          "Öffne im Tab „Konten“ die Option „Weitere Spieleinstellungen“. Kopiere die Daten, kehre zur App zurück und tippe auf „Schnell aktualisieren“, um das passende Dorf zu finden."
+        ]
+      ],
+      "android": [
+        "Widget auf dem Startbildschirm",
+        "Die Konto- und Kategoriefilter der Timer gelten auch im Widget. Wenn genug Platz ist, siehst du dort auch die nächste Aufgabe und ihre Kosten."
+      ]
+    },
+    "es": {
+      "label": "Avisos",
+      "title": "Las mejoras de cada aldea de un vistazo",
+      "items": [
+        [
+          "Consulta el progreso de tu aldea",
+          "En la pestaña Aldea, consulta el nivel de tus estructuras, héroes y animales, además del tiempo y los recursos que te faltan para alcanzar tu objetivo."
+        ],
+        [
+          "Planifica tus próximas tareas",
+          "Organiza por separado las tareas de los constructores, la investigación y las mejoras de los animales. La cronología ordena las próximas tareas de tus cuentas según cuándo puedas empezarlas."
+        ],
+        [
+          "La siguiente tarea y su coste en el aviso de fin",
+          "Si tienes un plan, el temporizador correspondiente y el aviso de fin muestran la siguiente tarea y los recursos necesarios."
+        ],
+        [
+          "Ten en cuenta el efecto de las pociones",
+          "Tras usar una poción del constructor o de investigación, vuelve a importar la aldea para ajustar el tiempo restante. Puedes simular su efecto en el plan antes de usarla."
+        ],
+        [
+          "Actualiza varias aldeas más rápido",
+          "En la pestaña Cuentas, abre «Más ajustes del juego». Copia los datos, vuelve a la aplicación y pulsa «Actualización rápida» para encontrar la aldea correspondiente."
+        ]
+      ],
+      "android": [
+        "Widget de la pantalla de inicio",
+        "Los filtros de cuenta y categoría de los temporizadores también se aplican al widget. Si hay espacio, verás la siguiente tarea y su coste."
+      ]
+    },
+    "it": {
+      "label": "Avvisi",
+      "title": "Le migliorie di ogni villaggio a colpo d’occhio",
+      "items": [
+        [
+          "Segui i progressi del villaggio",
+          "Nella scheda Villaggio puoi vedere il livello di edifici, eroi e famigli, il tempo che manca e le risorse necessarie per raggiungere il tuo obiettivo."
+        ],
+        [
+          "Pianifica i prossimi lavori",
+          "Crea piani separati per costruttori, ricerca e famigli. La cronologia mostra i prossimi lavori di tutti gli account nell’ordine in cui puoi avviarli."
+        ],
+        [
+          "Prossimo lavoro e costo nella notifica di fine",
+          "Se hai un piano, il timer associato e la notifica di fine mostrano il prossimo lavoro e le risorse necessarie."
+        ],
+        [
+          "Calcola l’effetto delle pozioni",
+          "Dopo aver usato una pozione del costruttore o della ricerca, importa di nuovo il villaggio per aggiornare il tempo rimasto. Nel piano puoi simulare l’effetto della pozione prima di usarla."
+        ],
+        [
+          "Aggiorna più villaggi in meno tempo",
+          "Dalla scheda Account apri «Altre impostazioni di gioco». Copia i dati, torna nell’app e tocca «Aggiorna subito» per trovare il villaggio corrispondente."
+        ]
+      ],
+      "android": [
+        "Widget della schermata Home",
+        "I filtri per account e categoria dei timer valgono anche per il widget. Se c’è spazio, vedrai anche il prossimo lavoro e il costo."
+      ]
+    },
+    "nl": {
+      "label": "Mededelingen",
+      "title": "De geplande upgrades per dorp in één oogopslag",
+      "items": [
+        [
+          "Bekijk de voortgang van je dorp",
+          "Op het tabblad Dorp zie je het huidige niveau van je gebouwen, helden en dieren. Je ziet ook hoeveel tijd en grondstoffen je nog nodig hebt om je doel te bereiken."
+        ],
+        [
+          "Plan je volgende taken",
+          "Maak aparte plannen voor bouwvakkers, onderzoek en dieren. Op de tijdlijn staan de volgende taken van al je accounts in de volgorde waarin je ze kunt starten."
+        ],
+        [
+          "De volgende taak en kosten in de eindmelding",
+          "Als je een taak inplant, tonen de bijbehorende timer en de eindmelding de volgende taak en de benodigde grondstoffen."
+        ],
+        [
+          "Houd rekening met drankjes",
+          "Importeer je dorp opnieuw nadat je een bouwvakkersdrankje of onderzoeksdrankje hebt gebruikt. De resterende tijd wordt dan aangepast. Je kunt het effect vooraf simuleren in je planning."
+        ],
+        [
+          "Werk meerdere dorpen sneller bij",
+          "Open ‘Meer spelinstellingen’ op het tabblad Accounts. Kopieer de gegevens, ga terug naar de app en tik op ‘Snel bijwerken’ om het juiste dorp te vinden."
+        ]
+      ],
+      "android": [
+        "Widget op je startscherm",
+        "De account- en categoriefilters van de timers gelden ook voor de widget. Als er ruimte is, zie je ook de volgende taak en de kosten."
+      ]
+    },
+    "no": {
+      "label": "Kunngjøringer",
+      "title": "Oppgraderingsplaner for hver landsby på et øyeblikk",
+      "items": [
+        [
+          "Følg utviklingen i landsbyen",
+          "På fanen Landsby ser du nivåene til bygninger, helter og kjæledyr. Du ser også hvor mye tid og ressurser du trenger for å nå målet ditt."
+        ],
+        [
+          "Planlegg de neste oppgavene",
+          "Lag egne planer for byggere, forskning og kjæledyr. Tidslinjen viser de neste oppgavene for alle kontoene i den rekkefølgen du kan starte dem."
+        ],
+        [
+          "Neste oppgave og pris i varselet om fullført arbeid",
+          "Når du har en plan, viser den tilknyttede tidtakeren og varselet om fullført arbeid neste oppgave og ressursene du trenger."
+        ],
+        [
+          "Ta med effekten av eliksirer",
+          "Importer landsbyen på nytt etter at du har brukt en bygger- eller forskningseliksir, så justeres tiden som gjenstår. Du kan simulere effekten i planen før du bruker eliksiren."
+        ],
+        [
+          "Oppdater flere landsbyer raskere",
+          "Åpne «Flere spillinnstillinger» fra fanen Kontoer. Kopier dataene, gå tilbake til appen og trykk på «Rask oppdatering» for å finne riktig landsby."
+        ]
+      ],
+      "android": [
+        "Modul på startskjermen",
+        "Filtrene for konto og kategori i tidtakerne gjelder også for modulen. Hvis det er plass, ser du neste oppgave og hva den koster."
+      ]
+    },
+    "pt": {
+      "label": "Avisos",
+      "title": "Veja de uma vez as melhorias planejadas para cada vila",
+      "items": [
+        [
+          "Acompanhe o progresso da vila",
+          "Na aba Vila, confira o nível atual das construções, dos heróis e dos animais, além do tempo e dos recursos que faltam para atingir sua meta."
+        ],
+        [
+          "Planeje as próximas tarefas",
+          "Crie planos separados para construtores, pesquisas e animais. A linha do tempo mostra as próximas tarefas de todas as contas na ordem em que você pode iniciá-las."
+        ],
+        [
+          "Próxima tarefa e custo no aviso de conclusão",
+          "Com um plano definido, o cronômetro correspondente e o aviso de conclusão mostram a próxima tarefa e os recursos necessários."
+        ],
+        [
+          "Considere o efeito das poções",
+          "Depois de usar uma poção do construtor ou de pesquisa, importe a vila novamente para ajustar o tempo restante. Você pode simular o efeito no plano antes de usar a poção."
+        ],
+        [
+          "Atualize várias vilas mais rápido",
+          "Na aba Contas, abra “Mais ajustes do jogo”. Copie os dados, volte ao app e toque em “Atualização rápida” para encontrar a vila correspondente."
+        ]
+      ],
+      "android": [
+        "Widget da tela inicial",
+        "Os filtros de conta e categoria dos cronômetros também se aplicam ao widget. Se houver espaço, ele mostra a próxima tarefa e o custo."
+      ]
+    },
+    "fi": {
+      "label": "Tiedotteet",
+      "title": "Kylien päivityssuunnitelmat yhdellä silmäyksellä",
+      "items": [
+        [
+          "Seuraa kylän edistymistä",
+          "Kylä-välilehdellä näet rakennusten, sankarien ja lemmikkien nykyiset tasot sekä tavoitteen saavuttamiseen tarvittavan ajan ja resurssit."
+        ],
+        [
+          "Suunnittele seuraavat työt",
+          "Tee omat suunnitelmat rakentajille, tutkimukselle ja lemmikeille. Aikajanalla näet kaikkien tilien seuraavat työt siinä järjestyksessä, jossa voit aloittaa ne."
+        ],
+        [
+          "Seuraava työ ja hinta valmistumisilmoituksessa",
+          "Kun olet tehnyt suunnitelman, näet seuraavan työn ja tarvittavat resurssit sekä siihen liittyvässä ajastimessa että valmistumisilmoituksessa."
+        ],
+        [
+          "Huomioi juomien vaikutus",
+          "Kun olet käyttänyt rakentaja- tai tutkimusjuoman, tuo kylä uudelleen, niin jäljellä oleva aika päivittyy. Voit simuloida vaikutusta suunnitelmassa ennen juoman käyttöä."
+        ],
+        [
+          "Päivitä useita kyliä nopeammin",
+          "Avaa Tilit-välilehdeltä Pelin lisäasetukset. Kopioi tiedot, palaa sovellukseen ja valitse Pikapäivitys, niin sovellus löytää oikean kylän."
+        ]
+      ],
+      "android": [
+        "Aloitusnäytön widget",
+        "Ajastinten tili- ja luokkasuodattimet koskevat myös widgetiä. Jos tilaa riittää, näet myös seuraavan työn ja sen hinnan."
+      ]
+    },
+    "ru": {
+      "label": "Объявления",
+      "title": "Планы улучшений для каждой деревни",
+      "items": [
+        [
+          "Следите за развитием деревни",
+          "На вкладке «Деревня» видны текущие уровни зданий, героев и животных, а также время и ресурсы, которые ещё нужны для достижения цели."
+        ],
+        [
+          "Планируйте следующие задачи",
+          "Составьте отдельные планы для строителей, исследований и животных. В расписании следующие задачи всех аккаунтов идут в том порядке, в котором их можно начать."
+        ],
+        [
+          "Следующая задача и её цена в уведомлении о завершении",
+          "Если у вас есть план, в соответствующем таймере и уведомлении о завершении появятся следующая задача и необходимые ресурсы."
+        ],
+        [
+          "Учитывайте действие зелий",
+          "После использования зелья строителя или исследования снова импортируйте деревню, чтобы пересчитать оставшееся время. В плане можно заранее оценить эффект зелья."
+        ],
+        [
+          "Обновляйте несколько деревень быстрее",
+          "На вкладке «Аккаунты» откройте «Доп. настройки игры». Скопируйте данные, вернитесь в приложение и нажмите «Быстрое обновление», чтобы найти нужную деревню."
+        ]
+      ],
+      "android": [
+        "Виджет на главном экране",
+        "В виджете действуют те же фильтры по аккаунтам и категориям, что и у таймеров. Если хватит места, появятся следующая задача и её стоимость."
+      ]
+    },
+    "tr": {
+      "label": "Duyurular",
+      "title": "Her köyün yükseltme planını bir bakışta görün",
+      "items": [
+        [
+          "Köyün gelişimini takip edin",
+          "Köy sekmesinde binaların, kahramanların ve hayvanların mevcut seviyelerini, hedefinize ulaşmak için gereken süreyi ve kaynakları görebilirsiniz."
+        ],
+        [
+          "Sıradaki işleri planlayın",
+          "İnşaatçılar, araştırma ve hayvanlar için ayrı planlar oluşturun. Zaman çizelgesi, tüm hesaplarınızdaki sonraki işleri başlayabileceğiniz sıraya göre gösterir."
+        ],
+        [
+          "Bitiş bildiriminde sonraki iş ve maliyeti",
+          "Plan yaptığınızda ilgili sayaçta ve bitiş bildiriminde sonraki iş ile gereken kaynaklar görünür."
+        ],
+        [
+          "İksirlerin etkisini hesaba katın",
+          "İnşaatçı veya araştırma iksiri kullandıktan sonra köyü yeniden içe aktarın. Kalan süre güncellenir. İksiri kullanmadan önce etkisini planda deneyebilirsiniz."
+        ],
+        [
+          "Birden fazla köyü daha hızlı güncelleyin",
+          "Hesaplar sekmesinden “Ek oyun ayarları”nı açın. Verileri kopyalayıp uygulamaya dönün ve ilgili köyü bulmak için “Hızlı güncelle”ye dokunun."
+        ]
+      ],
+      "android": [
+        "Ana ekran widget’ı",
+        "Sayaçlardaki hesap ve kategori filtreleri widget için de geçerlidir. Yer varsa sonraki iş ve maliyeti de görünür."
+      ]
+    },
+    "th": {
+      "label": "ประกาศ",
+      "title": "ดูแผนอัปเกรดของแต่ละหมู่บ้านได้ในพริบตา",
+      "items": [
+        [
+          "ติดตามความคืบหน้าของหมู่บ้าน",
+          "ในแท็บหมู่บ้าน ดูเลเวลปัจจุบันของสิ่งก่อสร้าง ผู้กล้า และสัตว์เลี้ยง พร้อมเวลาที่เหลือและทรัพยากรที่ต้องใช้เพื่อให้ถึงเป้าหมาย"
+        ],
+        [
+          "วางแผนงานต่อไป",
+          "แยกแผนสำหรับช่างก่อสร้าง งานวิจัย และสัตว์เลี้ยงได้ ไทม์ไลน์จะแสดงงานต่อไปของทุกบัญชี เรียงตามเวลาที่เริ่มได้"
+        ],
+        [
+          "ดูงานต่อไปและค่าใช้จ่ายเมื่อได้รับแจ้งว่างานเสร็จ",
+          "เมื่อวางแผนแล้ว ตัวจับเวลาและการแจ้งเตือนเมื่องานเสร็จจะแสดงงานต่อไปพร้อมทรัพยากรที่ต้องใช้"
+        ],
+        [
+          "คำนวณผลของน้ำยา",
+          "หลังใช้น้ำยาช่างก่อสร้างหรือน้ำยาวิจัย ให้นำเข้าหมู่บ้านอีกครั้งเพื่อปรับเวลาที่เหลือ ลองจำลองผลในแผนงานก่อนใช้จริงได้"
+        ],
+        [
+          "อัปเดตหลายหมู่บ้านได้เร็วขึ้น",
+          "เปิด “การตั้งค่าเพิ่มเติมในเกม” จากแท็บบัญชี คัดลอกข้อมูลแล้วกลับมาที่แอป จากนั้นแตะ “อัปเดตด่วน” เพื่อค้นหาหมู่บ้านที่ตรงกัน"
+        ]
+      ],
+      "android": [
+        "วิดเจ็ตบนหน้าจอหลัก",
+        "วิดเจ็ตใช้ตัวกรองบัญชีและหมวดหมู่เดียวกับตัวจับเวลา หากมีพื้นที่พอจะแสดงงานต่อไปและค่าใช้จ่ายด้วย"
+      ]
+    },
+    "vi": {
+      "label": "Thông báo",
+      "title": "Xem nhanh kế hoạch nâng cấp của từng làng",
+      "items": [
+        [
+          "Theo dõi tiến độ của làng",
+          "Trong thẻ Làng, bạn có thể xem cấp hiện tại của công trình, tướng và linh thú, cùng thời gian và tài nguyên còn cần để đạt mục tiêu."
+        ],
+        [
+          "Lên kế hoạch cho việc tiếp theo",
+          "Lập kế hoạch riêng cho thợ xây, nghiên cứu và linh thú. Dòng thời gian sắp xếp các việc tiếp theo của mọi tài khoản theo thời điểm có thể bắt đầu."
+        ],
+        [
+          "Việc tiếp theo và chi phí trong thông báo hoàn tất",
+          "Khi có kế hoạch, bộ đếm tương ứng và thông báo hoàn tất sẽ hiển thị việc tiếp theo cùng lượng tài nguyên cần dùng."
+        ],
+        [
+          "Tính cả tác dụng của thuốc",
+          "Sau khi dùng thuốc thợ xây hoặc thuốc nghiên cứu, hãy nhập lại dữ liệu làng để điều chỉnh thời gian còn lại. Bạn có thể mô phỏng tác dụng của thuốc trong kế hoạch trước khi dùng."
+        ],
+        [
+          "Cập nhật nhiều làng nhanh hơn",
+          "Từ thẻ Tài khoản, mở “Cài đặt khác trong game”. Sao chép dữ liệu, quay lại ứng dụng rồi nhấn “Cập nhật nhanh” để tìm đúng làng."
+        ]
+      ],
+      "android": [
+        "Tiện ích trên màn hình chính",
+        "Tiện ích dùng chung bộ lọc tài khoản và danh mục với bộ đếm. Nếu đủ chỗ, tiện ích còn hiển thị việc tiếp theo và chi phí."
+      ]
+    },
+    "id": {
+      "label": "Pengumuman",
+      "title": "Lihat sekilas rencana peningkatan setiap desa",
+      "items": [
+        [
+          "Pantau progres desa",
+          "Di tab Desa, lihat level bangunan, pahlawan, dan hewan saat ini, serta waktu dan sumber daya yang masih dibutuhkan untuk mencapai target."
+        ],
+        [
+          "Rencanakan tugas berikutnya",
+          "Buat rencana terpisah untuk tukang, riset, dan hewan. Linimasa mengurutkan tugas berikutnya dari semua akun berdasarkan waktu paling awal untuk memulainya."
+        ],
+        [
+          "Tugas berikutnya dan biaya di notifikasi selesai",
+          "Jika sudah ada rencana, timer terkait dan notifikasi saat tugas selesai akan menampilkan tugas berikutnya serta sumber daya yang dibutuhkan."
+        ],
+        [
+          "Perhitungkan efek ramuan",
+          "Setelah memakai ramuan tukang atau riset, impor ulang desa untuk menyesuaikan sisa waktu. Kamu bisa menyimulasikan efeknya di rencana sebelum memakai ramuan."
+        ],
+        [
+          "Perbarui beberapa desa lebih cepat",
+          "Buka “Pengaturan game lainnya” dari tab Akun. Salin data, kembali ke aplikasi, lalu ketuk “Pembaruan cepat” untuk menemukan desa yang sesuai."
+        ]
+      ],
+      "android": [
+        "Widget layar utama",
+        "Filter akun dan kategori pada timer juga berlaku di widget. Jika ada ruang, widget juga menampilkan tugas berikutnya dan biayanya."
+      ]
+    },
+    "ms": {
+      "label": "Pengumuman",
+      "title": "Lihat pelan naik taraf setiap kampung sepintas lalu",
+      "items": [
+        [
+          "Pantau kemajuan kampung",
+          "Pada tab Kampung, lihat tahap semasa bangunan, wira dan haiwan peliharaan serta masa dan sumber yang masih diperlukan untuk mencapai sasaran."
+        ],
+        [
+          "Rancang tugas seterusnya",
+          "Buat pelan berasingan untuk pembina, penyelidikan dan haiwan peliharaan. Garis masa menyusun tugas seterusnya bagi semua akaun mengikut masa paling awal tugas boleh dimulakan."
+        ],
+        [
+          "Tugas seterusnya dan kos dalam notis tugas selesai",
+          "Apabila ada pelan, pemasa yang berkaitan dan pemberitahuan apabila tugas selesai akan memaparkan tugas seterusnya serta sumber yang diperlukan."
+        ],
+        [
+          "Ambil kira kesan posyen",
+          "Selepas menggunakan posyen pembina atau penyelidikan, import semula kampung untuk melaraskan baki masa. Anda boleh membuat simulasi kesannya dalam pelan sebelum menggunakan posyen."
+        ],
+        [
+          "Kemas kini beberapa kampung dengan lebih cepat",
+          "Buka “Tetapan permainan lain” daripada tab Akaun. Salin data, kembali ke aplikasi dan ketik “Kemas kini pantas” untuk mencari kampung yang sepadan."
+        ]
+      ],
+      "android": [
+        "Widget skrin utama",
+        "Penapis akaun dan kategori pada pemasa turut digunakan pada widget. Jika ruang mencukupi, widget juga memaparkan tugas seterusnya dan kosnya."
+      ]
+    }
+  }
+}
