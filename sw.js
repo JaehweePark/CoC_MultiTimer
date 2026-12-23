@@ -1,7 +1,7 @@
 // 서비스 워커 — PWA 알림 + 오프라인 캐시
 // iOS 홈 화면 PWA에서 로컬 예약 알림을 띄우기 위한 핵심 모듈
 
-const CACHE = "cctimer-1.0.23-34-7a68646b";
+const CACHE = "cctimer-1.0.23-34-1b71e112";
 
 // 오프라인 동작용 앱 셸. 동일 출처 자원만 설치 시 미리 캐시(원격 CDN은 fetch 시 지연 캐시).
 const SHELL = [
@@ -95,7 +95,7 @@ self.addEventListener("message", (event) => {
     timers.forEach((t) => clearTimeout(t));
     timers = [];
     const now = Date.now();
-    for (const item of msg.items) {
+    for (const [index, item] of msg.items.entries()) {
       const delay = item.at - now;
       if (delay <= 0) continue;
       // setTimeout은 워커가 살아있는 동안만 유효 → 앱이 포그라운드/최근일 때 보강
@@ -105,7 +105,7 @@ self.addEventListener("message", (event) => {
             body: item.body,
             icon: "./icons/icon-192.png",
             badge: "./icons/icon-192.png",
-            tag: "upg-" + item.at,
+            tag: "upg-" + item.at + "-" + index,
             data: { url: "./" },
           });
         }, delay);
@@ -114,12 +114,12 @@ self.addEventListener("message", (event) => {
     }
   } else if (msg.type === "FIRE_NOW") {
     // 앱 재진입 시 "이미 끝났어야 할" 알림을 한 번에 발화
-    for (const item of msg.items) {
+    for (const [index, item] of msg.items.entries()) {
       self.registration.showNotification(item.title, {
         body: item.body,
         icon: "./icons/icon-192.png",
         badge: "./icons/icon-192.png",
-        tag: "done-" + item.at,
+        tag: "done-" + item.at + "-" + index,
         data: { url: "./" },
       });
     }
